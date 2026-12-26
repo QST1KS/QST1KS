@@ -1,6 +1,6 @@
 # Hi, I'm QST1KS
 
-I'm a programmer. I write **JavaScript** and **Luau**, build tools with **Node.js**, and use **PowerShell** to automate builds and tests.
+I'm a programmer. I write **Python**, **JavaScript** and **Luau**, build tools with **Node.js**, and use **PowerShell** to automate builds and tests.
 
 ### What I work on
 
